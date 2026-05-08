@@ -1,0 +1,7 @@
+C:\Users\ADMIN\source\repos\CodingChallenge4\CodingChallenge4\bin\Debug\CodingChallenge4.exe.config
+C:\Users\ADMIN\source\repos\CodingChallenge4\CodingChallenge4\bin\Debug\CodingChallenge4.exe
+C:\Users\ADMIN\source\repos\CodingChallenge4\CodingChallenge4\bin\Debug\CodingChallenge4.pdb
+C:\Users\ADMIN\source\repos\CodingChallenge4\CodingChallenge4\obj\Debug\CodingChallenge4.csproj.AssemblyReference.cache
+C:\Users\ADMIN\source\repos\CodingChallenge4\CodingChallenge4\obj\Debug\CodingChallenge4.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\CodingChallenge4\CodingChallenge4\obj\Debug\CodingChallenge4.exe
+C:\Users\ADMIN\source\repos\CodingChallenge4\CodingChallenge4\obj\Debug\CodingChallenge4.pdb
